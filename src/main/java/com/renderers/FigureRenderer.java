@@ -1,4 +1,4 @@
-package com.Renderers;
+package com.renderers;
 
 public class FigureRenderer {
 }

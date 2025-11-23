@@ -1,4 +1,4 @@
-package com.Figure;
+package com.figure;
 
 public class Point {
 }
